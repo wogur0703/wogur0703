@@ -11,7 +11,10 @@
 
 ### 이미지
 
-![Debug Quest 이미지](./images/artwork.png)
+![Debug Quest 이미지]
+
+<img width="1024" height="572" alt="artwork" src="https://github.com/user-attachments/assets/89cb1dc7-b1ea-4244-ab24-6b1421b7ff33" />
+
 
 ### 영상
 
