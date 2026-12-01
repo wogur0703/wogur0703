@@ -67,7 +67,10 @@ https://github.com/user-attachments/assets/7a5fb32f-949a-4669-89b2-55689787c958
   `ERR`, `404` 문구와 함께 부서지는 장면이 의도대로 표현되었습니다. 체력바(HP bar)까지 들어가 실제 게임 화면 같은 느낌이 났습니다.
 - **아쉬웠던 점**: 적을 물리쳤을 때의 보상감(해결됐다는 표시)이 없었고, 주인공이 작게 표현되었습니다.
 
-![v1 이미지](./images/v1.png)
+![v1 이미지]
+
+<img width="1024" height="572" alt="v1" src="https://github.com/user-attachments/assets/7b64f07c-a6d2-404b-9934-db8054cf4a6c" />
+
 
 ### 2단계. 이미지 v2 수정
 **수정 프롬프트**
@@ -80,7 +83,10 @@ https://github.com/user-attachments/assets/7a5fb32f-949a-4669-89b2-55689787c958
   한 번에 두 가지를 요청하면 일부만 반영된다는 것을 알게 되었습니다.
 - **최종본 선택 이유**: "버그를 고친다"는 작품의 핵심 메시지가 `FIXED!` 문구로 분명하게 드러나 v2를 최종 이미지로 선택했습니다.
 
-![v2 이미지](./images/artwork.png)
+![v2 이미지]
+
+<img width="1024" height="572" alt="artwork" src="https://github.com/user-attachments/assets/22b5002e-9fe9-476b-9ab5-279fe7fff523" />
+
 
 ### 3단계. 영상 제작
 최종 이미지를 영상으로 만들었습니다.
