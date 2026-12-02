@@ -9,7 +9,7 @@ AI로 만든 작품과 만든 과정을 소개합니다.
 
 > 코딩해서 돈 벌고 싶다는 마음을 한 장에 담았습니다.
 
-![Code to Cash 이미지]
+[Code to Cash 이미지]
 
 <img width="2752" height="1536" alt="Gemini_Generated_Image_gnmr1agnmr1agnmr" src="https://github.com/user-attachments/assets/b75af53d-1de3-4d09-b994-61bd903aaca9" />
 
